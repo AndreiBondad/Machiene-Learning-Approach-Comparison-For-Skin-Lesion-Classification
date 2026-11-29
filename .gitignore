@@ -1,5 +1,12 @@
+<<<<<<< HEAD
 .venv/
 __pycache__/
 *.pyc
 .DS_Store
 *.npz
+=======
+shim-start.lock
+HAM10000Dataset/
+412ProjectProposalBhavyaNagarAndreiBondad.pdf
+CS412_IntermediateReport_BhavyaNagar_AndreiBondad.pdf
+>>>>>>> origin/ResNet18Branch
